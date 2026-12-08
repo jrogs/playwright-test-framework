@@ -1,0 +1,14 @@
+{
+  "name": "playwright-test-framework",
+  "version": "1.0.0",
+  "description": "A scalable, maintainable test automation framework for web, API and database testing using Playwright and TypeScript.",
+  "main": "index.js",
+  "scripts": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "1.61",
+    "@types/node": "^26.6.11"
+  }
+}
