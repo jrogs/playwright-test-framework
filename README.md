@@ -50,4 +50,32 @@ The framework targets the Restful Booker Platform, a demonstration hotel booking
 
 ## Architecture
 
-The framework architecture will evolve as requirements are introduced. Design decisions will prioritize
+The framework architecture will evolve as requirements are introduced. Design decisions will prioritize maintainability, reusability, reliability and simplicity while avoiding unnecessary abstraction.
+
+Detailed architecture documentation will be added as the framework matures.
+
+## Installation
+
+Installation instructions and environment prerequisites will be documented following completion of the framework foundation.
+
+## Test Execution
+
+Execution commands, browser configurations and reporting instructions will be documented as functionality becomes available.
+
+## Development Workflow
+
+This project follows an Agile development workflow using GitHub Issues, feature branches and pull requests.
+
+Each feature is developed against defined requirements and acceptance criteria, validated through testing and reviewed before merging into the main branch.
+
+[View Project Backlog](https://github.com/jrogs/playwright-test-framework/issues)
+
+## Project Status
+
+Early development — Sprint 1: Framework Foundation.
+
+## Author
+
+Jake Rogers
+
+Software Engineer | SDET | Test Infrastructure & Automation Engineering
